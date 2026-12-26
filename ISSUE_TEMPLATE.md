@@ -9,6 +9,7 @@ Thanks for your contribution! If you're submitting a tutorial, please ensure it 
 <!-- the original title from the article, repository, ... -->
 
 ### Tutorial URL
+<!-- Prefer a direct HTTPS link. Check that it opens the tutorial. -->
 
 ### Category
 * [ ] 3D Renderer
